@@ -1,0 +1,110 @@
+name: Build
+
+on:
+  push:
+    branches: [main]
+    tags: ["v*"]
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  build:
+    runs-on: windows-latest
+    defaults:
+      run:
+        shell: pwsh
+    steps:
+      - uses: actions/checkout@v7
+
+      - uses: actions/setup-dotnet@v6
+        with:
+          dotnet-version: 10.0.x
+
+      - name: Choose version
+        # v1.2.3 gives 1.2.3; other builds use the version from the project file.
+        run: |
+          if ($env:GITHUB_REF -like 'refs/tags/v*') {
+            $version = $env:GITHUB_REF_NAME.Substring(1)
+          } else {
+            $version = dotnet msbuild src/TuneLift -getProperty:Version
+          }
+          if ($version -notmatch '^\d+\.\d+\.\d+(-[0-9A-Za-z.-]+)?$') { throw "Bad version: $version" }
+          "VERSION=$version" >> $env:GITHUB_ENV
+
+      - name: Test
+        run: dotnet test -c Release
+
+      - name: Publish
+        run: >
+          dotnet publish src/TuneLift -c Release -r win-x64 --self-contained
+          -p:Version=$env:VERSION
+          -p:PublishSingleFile=true
+          -p:IncludeNativeLibrariesForSelfExtract=true
+          -p:EnableCompressionInSingleFile=true
+          -p:ContinuousIntegrationBuild=true
+          -p:DebugType=none
+          -o publish
+
+      - name: Build installer
+        run: |
+          $iscc = "${env:ProgramFiles(x86)}\Inno Setup 6\ISCC.exe"
+          if (-not (Test-Path $iscc)) { choco install innosetup --yes --no-progress }
+          New-Item -ItemType Directory dist | Out-Null
+          & $iscc /Qp "/DAppVersion=$env:VERSION" "/DSourceExe=$PWD\publish\TuneLift.exe" installer\TuneLift.iss
+          if ($LASTEXITCODE) { exit $LASTEXITCODE }
+          Copy-Item publish\TuneLift.exe "dist\TuneLift-$env:VERSION-win-x64-portable.exe"
+
+      - name: Check installer
+        # Installs silently, starts the app, then uninstalls.
+        run: |
+          $dir = "$env:RUNNER_TEMP\TuneLift"
+          $setup = Start-Process "dist\TuneLift-$env:VERSION-win-x64-setup.exe" "/VERYSILENT /SUPPRESSMSGBOXES /NORESTART /CURRENTUSER /DIR=`"$dir`"" -Wait -PassThru
+          if ($setup.ExitCode) { throw "Setup failed: $($setup.ExitCode)" }
+          $app = Start-Process "$dir\TuneLift.exe" -PassThru
+          Start-Sleep 15
+          $app.Refresh()
+          if ($app.HasExited) { throw "TuneLift exited with code $($app.ExitCode)" }
+          if ($app.MainWindowTitle -ne 'TuneLift') { throw "No main window" }
+          Stop-Process -Id $app.Id
+          $app.WaitForExit()
+          Start-Process "$dir\unins000.exe" '/VERYSILENT /SUPPRESSMSGBOXES /NORESTART' -Wait
+          if (Test-Path "$dir\TuneLift.exe") { throw 'Uninstall left TuneLift.exe behind' }
+
+      - name: Checksums
+        run: |
+          Get-ChildItem dist -Filter *.exe | ForEach-Object {
+            "$((Get-FileHash $_ -Algorithm SHA256).Hash.ToLower())  $($_.Name)"
+          } | Set-Content dist\SHA256SUMS.txt
+          Get-Content dist\SHA256SUMS.txt
+          Get-ChildItem dist | Select-Object Name, Length
+
+      - uses: actions/upload-artifact@v7
+        with:
+          name: TuneLift-${{ env.VERSION }}-win-x64
+          path: dist/*
+          if-no-files-found: error
+
+  release:
+    if: startsWith(github.ref, 'refs/tags/v')
+    needs: build
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/download-artifact@v8
+        with:
+          path: dist
+          merge-multiple: true
+
+      - name: Create release
+        env:
+          GH_TOKEN: ${{ github.token }}
+          GH_REPO: ${{ github.repository }}
+          TAG: ${{ github.ref_name }}
+        run: |
+          flags=()
+          if [[ "$TAG" == *-* ]]; then flags+=(--prerelease); fi
+          gh release create "$TAG" dist/* --verify-tag --generate-notes --title "TuneLift ${TAG#v}" "${flags[@]}"

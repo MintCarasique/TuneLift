@@ -1,0 +1,91 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <resheader name="resmimetype"><value>text/microsoft-resx</value></resheader>
+  <resheader name="version"><value>2.0</value></resheader>
+  <resheader name="reader"><value>System.Resources.ResXResourceReader, System.Windows.Forms</value></resheader>
+  <resheader name="writer"><value>System.Resources.ResXResourceWriter, System.Windows.Forms</value></resheader>
+  <data name="AllMusic" xml:space="preserve"><value>All music</value></data>
+  <data name="Untitled" xml:space="preserve"><value>Untitled</value></data>
+  <data name="UnknownArtist" xml:space="preserve"><value>Unknown Artist</value></data>
+  <data name="UnknownAlbum" xml:space="preserve"><value>Unknown Album</value></data>
+  <data name="Compilations" xml:space="preserve"><value>Compilations</value></data>
+  <data name="DefaultPlaylistName" xml:space="preserve"><value>Playlist</value></data>
+  <data name="XmlInvalid" xml:space="preserve"><value>The file is damaged or isn't XML.</value></data>
+  <data name="FileReadError" xml:space="preserve"><value>Couldn't read the file: {0}</value></data>
+  <data name="XmlNotLibrary" xml:space="preserve"><value>This isn't an iTunes library file: it has no track list.</value></data>
+  <data name="ItunesNotResponding" xml:space="preserve"><value>iTunes isn't responding. Close any dialogs open in iTunes, and make sure both apps run with the same permissions.</value></data>
+  <data name="ItunesNotInstalled" xml:space="preserve"><value>iTunes isn't installed. Open a library XML file instead.</value></data>
+  <data name="TrackNotLocal" xml:space="preserve"><value>The file isn't on this computer (the track may be only in iCloud)</value></data>
+  <data name="TrackProtected" xml:space="preserve"><value>Protected with FairPlay: won't play outside Apple apps</value></data>
+  <data name="FileNotFound" xml:space="preserve"><value>File not found: {0}</value></data>
+  <data name="TargetIsLibraryFile" xml:space="preserve"><value>A file from the library itself is in this place. Choose another folder</value></data>
+  <data name="AlreadyExists" xml:space="preserve"><value>Already exists: {0}</value></data>
+  <data name="DiskFull" xml:space="preserve"><value>The disk is full.</value></data>
+  <data name="DestinationLost" xml:space="preserve"><value>The destination folder is no longer available.</value></data>
+  <data name="PlaylistWriteError" xml:space="preserve"><value>Couldn't write the playlist: {0}</value></data>
+  <data name="LayoutArtistAlbum" xml:space="preserve"><value>Artist / Album / 01 Title</value></data>
+  <data name="LayoutArtistDashAlbum" xml:space="preserve"><value>Artist - Album / 01 Title</value></data>
+  <data name="LayoutArtist" xml:space="preserve"><value>Artist / Title</value></data>
+  <data name="LayoutFlat" xml:space="preserve"><value>One folder: Artist - Title</value></data>
+  <data name="LayoutFlatOrdered" xml:space="preserve"><value>One folder: in list order</value></data>
+  <data name="LayoutCustom" xml:space="preserve"><value>Custom template</value></data>
+  <data name="ConflictSkip" xml:space="preserve"><value>Skip</value></data>
+  <data name="ConflictOverwrite" xml:space="preserve"><value>Replace</value></data>
+  <data name="ConflictKeepBoth" xml:space="preserve"><value>Keep both</value></data>
+  <data name="LanguageSystem" xml:space="preserve"><value>System language</value></data>
+  <data name="Language" xml:space="preserve"><value>Language</value></data>
+  <data name="SelectedSummary" xml:space="preserve"><value>{0:N0} of {1:N0} selected · {2}</value></data>
+  <data name="PathExample" xml:space="preserve"><value>Example: {0}</value></data>
+  <data name="ConnectingToItunes" xml:space="preserve"><value>Connecting to iTunes…</value></data>
+  <data name="ReadingLibraryFile" xml:space="preserve"><value>Reading the library file…</value></data>
+  <data name="ReadingPlaylists" xml:space="preserve"><value>Reading playlists…</value></data>
+  <data name="ReadingTracks" xml:space="preserve"><value>Reading tracks: {0:N0} of {1:N0}</value></data>
+  <data name="LibraryNotLoaded" xml:space="preserve"><value>Library not loaded</value></data>
+  <data name="LibraryNotLoadedHint" xml:space="preserve"><value>Load it from iTunes or open an exported XML file.</value></data>
+  <data name="ExportNotStarted" xml:space="preserve"><value>Export not started</value></data>
+  <data name="FullPathRequired" xml:space="preserve"><value>Enter the full path to the folder, for example D:\Music.</value></data>
+  <data name="Starting" xml:space="preserve"><value>Starting…</value></data>
+  <data name="ExportProgress" xml:space="preserve"><value>{0:N0} of {1:N0} · {2}</value></data>
+  <data name="ExportFailed" xml:space="preserve"><value>Export failed</value></data>
+  <data name="ResultCopied" xml:space="preserve"><value>Copied: {0:N0}</value></data>
+  <data name="ResultSkipped" xml:space="preserve"><value>, skipped: {0:N0}</value></data>
+  <data name="ResultFailed" xml:space="preserve"><value>, failed: {0:N0}</value></data>
+  <data name="ResultUnprocessed" xml:space="preserve"><value>, not processed: {0:N0}</value></data>
+  <data name="ResultPlaylist" xml:space="preserve"><value>. Playlist: {0}</value></data>
+  <data name="ExportInterrupted" xml:space="preserve"><value>Export interrupted</value></data>
+  <data name="ExportCancelled" xml:space="preserve"><value>Export cancelled</value></data>
+  <data name="ExportPartial" xml:space="preserve"><value>Export finished, but not completely</value></data>
+  <data name="ExportDone" xml:space="preserve"><value>Export finished</value></data>
+  <data name="SizeGB" xml:space="preserve"><value>{0:0.0} GB</value></data>
+  <data name="SizeMB" xml:space="preserve"><value>{0:0.0} MB</value></data>
+  <data name="SizeKB" xml:space="preserve"><value>{0:0} KB</value></data>
+  <data name="PickFolderTitle" xml:space="preserve"><value>Export folder</value></data>
+  <data name="PickXmlTitle" xml:space="preserve"><value>iTunes library file</value></data>
+  <data name="XmlFileType" xml:space="preserve"><value>iTunes library</value></data>
+  <data name="NotCopied" xml:space="preserve"><value>Not copied: {0:N0}</value></data>
+  <data name="Close" xml:space="preserve"><value>Close</value></data>
+  <data name="Library" xml:space="preserve"><value>Library</value></data>
+  <data name="LoadFromItunes" xml:space="preserve"><value>Load from iTunes</value></data>
+  <data name="OpenXml" xml:space="preserve"><value>Open library XML</value></data>
+  <data name="AppHeading" xml:space="preserve"><value>Export music</value></data>
+  <data name="Search" xml:space="preserve"><value>Search</value></data>
+  <data name="SearchHint" xml:space="preserve"><value>By title, artist and album</value></data>
+  <data name="Details" xml:space="preserve"><value>Details</value></data>
+  <data name="OpenFolder" xml:space="preserve"><value>Open folder</value></data>
+  <data name="SelectAllVisible" xml:space="preserve"><value>Select all visible</value></data>
+  <data name="ColumnTitle" xml:space="preserve"><value>Title</value></data>
+  <data name="ColumnArtist" xml:space="preserve"><value>Artist</value></data>
+  <data name="ColumnAlbum" xml:space="preserve"><value>Album</value></data>
+  <data name="ColumnTime" xml:space="preserve"><value>Time</value></data>
+  <data name="ColumnSize" xml:space="preserve"><value>Size</value></data>
+  <data name="Cancel" xml:space="preserve"><value>Cancel</value></data>
+  <data name="Folder" xml:space="preserve"><value>Folder</value></data>
+  <data name="FolderHint" xml:space="preserve"><value>Where to save the tracks</value></data>
+  <data name="Browse" xml:space="preserve"><value>Browse…</value></data>
+  <data name="FileNames" xml:space="preserve"><value>File names</value></data>
+  <data name="Template" xml:space="preserve"><value>Template</value></data>
+  <data name="TemplateHint" xml:space="preserve"><value>{title} {artist} {albumartist} {album} {track} {disc} {year} {genre} {n} (position in the list). A slash creates a folder.</value></data>
+  <data name="IfFileExists" xml:space="preserve"><value>If file exists</value></data>
+  <data name="CreatePlaylist" xml:space="preserve"><value>Create an M3U8 playlist</value></data>
+  <data name="Export" xml:space="preserve"><value>Export</value></data>
+</root>

@@ -1,0 +1,9 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/TuneLift.Core/TuneLift.Core.csproj" />
+    <Project Path="src/TuneLift/TuneLift.csproj" />
+  </Folder>
+  <Folder Name="/tests/">
+    <Project Path="tests/TuneLift.Core.Tests/TuneLift.Core.Tests.csproj" />
+  </Folder>
+</Solution>

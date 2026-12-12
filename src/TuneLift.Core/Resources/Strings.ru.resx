@@ -1,0 +1,91 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <resheader name="resmimetype"><value>text/microsoft-resx</value></resheader>
+  <resheader name="version"><value>2.0</value></resheader>
+  <resheader name="reader"><value>System.Resources.ResXResourceReader, System.Windows.Forms</value></resheader>
+  <resheader name="writer"><value>System.Resources.ResXResourceWriter, System.Windows.Forms</value></resheader>
+  <data name="AllMusic" xml:space="preserve"><value>Вся музыка</value></data>
+  <data name="Untitled" xml:space="preserve"><value>Без названия</value></data>
+  <data name="UnknownArtist" xml:space="preserve"><value>Неизвестный исполнитель</value></data>
+  <data name="UnknownAlbum" xml:space="preserve"><value>Неизвестный альбом</value></data>
+  <data name="Compilations" xml:space="preserve"><value>Сборники</value></data>
+  <data name="DefaultPlaylistName" xml:space="preserve"><value>Плейлист</value></data>
+  <data name="XmlInvalid" xml:space="preserve"><value>Файл повреждён или не является XML.</value></data>
+  <data name="FileReadError" xml:space="preserve"><value>Не удалось прочитать файл: {0}</value></data>
+  <data name="XmlNotLibrary" xml:space="preserve"><value>Это не файл медиатеки iTunes: в нём нет списка треков.</value></data>
+  <data name="ItunesNotResponding" xml:space="preserve"><value>iTunes не отвечает. Закройте в нём открытые диалоги и проверьте, что обе программы запущены с одинаковыми правами.</value></data>
+  <data name="ItunesNotInstalled" xml:space="preserve"><value>iTunes не установлен. Откройте XML-файл медиатеки.</value></data>
+  <data name="TrackNotLocal" xml:space="preserve"><value>Файла нет на компьютере (возможно, трек только в iCloud)</value></data>
+  <data name="TrackProtected" xml:space="preserve"><value>Защищён FairPlay: вне программ Apple играть не будет</value></data>
+  <data name="FileNotFound" xml:space="preserve"><value>Файл не найден: {0}</value></data>
+  <data name="TargetIsLibraryFile" xml:space="preserve"><value>На этом месте лежит файл самой медиатеки, выберите другую папку</value></data>
+  <data name="AlreadyExists" xml:space="preserve"><value>Уже есть: {0}</value></data>
+  <data name="DiskFull" xml:space="preserve"><value>На диске закончилось место.</value></data>
+  <data name="DestinationLost" xml:space="preserve"><value>Папка назначения стала недоступна.</value></data>
+  <data name="PlaylistWriteError" xml:space="preserve"><value>Не удалось записать плейлист: {0}</value></data>
+  <data name="LayoutArtistAlbum" xml:space="preserve"><value>Исполнитель / Альбом / 01 Название</value></data>
+  <data name="LayoutArtistDashAlbum" xml:space="preserve"><value>Исполнитель - Альбом / 01 Название</value></data>
+  <data name="LayoutArtist" xml:space="preserve"><value>Исполнитель / Название</value></data>
+  <data name="LayoutFlat" xml:space="preserve"><value>Одна папка: Исполнитель - Название</value></data>
+  <data name="LayoutFlatOrdered" xml:space="preserve"><value>Одна папка: в порядке списка</value></data>
+  <data name="LayoutCustom" xml:space="preserve"><value>Свой шаблон</value></data>
+  <data name="ConflictSkip" xml:space="preserve"><value>Пропустить</value></data>
+  <data name="ConflictOverwrite" xml:space="preserve"><value>Заменить</value></data>
+  <data name="ConflictKeepBoth" xml:space="preserve"><value>Сохранить оба</value></data>
+  <data name="LanguageSystem" xml:space="preserve"><value>Язык системы</value></data>
+  <data name="Language" xml:space="preserve"><value>Язык</value></data>
+  <data name="SelectedSummary" xml:space="preserve"><value>Выбрано {0:N0} из {1:N0} · {2}</value></data>
+  <data name="PathExample" xml:space="preserve"><value>Например: {0}</value></data>
+  <data name="ConnectingToItunes" xml:space="preserve"><value>Подключаюсь к iTunes…</value></data>
+  <data name="ReadingLibraryFile" xml:space="preserve"><value>Читаю файл медиатеки…</value></data>
+  <data name="ReadingPlaylists" xml:space="preserve"><value>Читаю плейлисты…</value></data>
+  <data name="ReadingTracks" xml:space="preserve"><value>Читаю треки: {0:N0} из {1:N0}</value></data>
+  <data name="LibraryNotLoaded" xml:space="preserve"><value>Медиатека не загружена</value></data>
+  <data name="LibraryNotLoadedHint" xml:space="preserve"><value>Загрузите её из iTunes или откройте экспортированный XML-файл.</value></data>
+  <data name="ExportNotStarted" xml:space="preserve"><value>Экспорт не начат</value></data>
+  <data name="FullPathRequired" xml:space="preserve"><value>Укажите полный путь к папке, например D:\Music.</value></data>
+  <data name="Starting" xml:space="preserve"><value>Начинаю…</value></data>
+  <data name="ExportProgress" xml:space="preserve"><value>{0:N0} из {1:N0} · {2}</value></data>
+  <data name="ExportFailed" xml:space="preserve"><value>Экспорт не выполнен</value></data>
+  <data name="ResultCopied" xml:space="preserve"><value>Скопировано: {0:N0}</value></data>
+  <data name="ResultSkipped" xml:space="preserve"><value>, пропущено: {0:N0}</value></data>
+  <data name="ResultFailed" xml:space="preserve"><value>, с ошибкой: {0:N0}</value></data>
+  <data name="ResultUnprocessed" xml:space="preserve"><value>, не обработано: {0:N0}</value></data>
+  <data name="ResultPlaylist" xml:space="preserve"><value>. Плейлист: {0}</value></data>
+  <data name="ExportInterrupted" xml:space="preserve"><value>Экспорт прерван</value></data>
+  <data name="ExportCancelled" xml:space="preserve"><value>Экспорт отменён</value></data>
+  <data name="ExportPartial" xml:space="preserve"><value>Экспорт завершён, но не полностью</value></data>
+  <data name="ExportDone" xml:space="preserve"><value>Экспорт завершён</value></data>
+  <data name="SizeGB" xml:space="preserve"><value>{0:0.0} ГБ</value></data>
+  <data name="SizeMB" xml:space="preserve"><value>{0:0.0} МБ</value></data>
+  <data name="SizeKB" xml:space="preserve"><value>{0:0} КБ</value></data>
+  <data name="PickFolderTitle" xml:space="preserve"><value>Папка для экспорта</value></data>
+  <data name="PickXmlTitle" xml:space="preserve"><value>Файл медиатеки iTunes</value></data>
+  <data name="XmlFileType" xml:space="preserve"><value>Медиатека iTunes</value></data>
+  <data name="NotCopied" xml:space="preserve"><value>Не скопировано: {0:N0}</value></data>
+  <data name="Close" xml:space="preserve"><value>Закрыть</value></data>
+  <data name="Library" xml:space="preserve"><value>Медиатека</value></data>
+  <data name="LoadFromItunes" xml:space="preserve"><value>Загрузить из iTunes</value></data>
+  <data name="OpenXml" xml:space="preserve"><value>Открыть XML медиатеки</value></data>
+  <data name="AppHeading" xml:space="preserve"><value>Экспорт музыки</value></data>
+  <data name="Search" xml:space="preserve"><value>Поиск</value></data>
+  <data name="SearchHint" xml:space="preserve"><value>По названию, исполнителю и альбому</value></data>
+  <data name="Details" xml:space="preserve"><value>Подробнее</value></data>
+  <data name="OpenFolder" xml:space="preserve"><value>Открыть папку</value></data>
+  <data name="SelectAllVisible" xml:space="preserve"><value>Выбрать все видимые</value></data>
+  <data name="ColumnTitle" xml:space="preserve"><value>Название</value></data>
+  <data name="ColumnArtist" xml:space="preserve"><value>Исполнитель</value></data>
+  <data name="ColumnAlbum" xml:space="preserve"><value>Альбом</value></data>
+  <data name="ColumnTime" xml:space="preserve"><value>Время</value></data>
+  <data name="ColumnSize" xml:space="preserve"><value>Размер</value></data>
+  <data name="Cancel" xml:space="preserve"><value>Отмена</value></data>
+  <data name="Folder" xml:space="preserve"><value>Папка</value></data>
+  <data name="FolderHint" xml:space="preserve"><value>Куда сохранить треки</value></data>
+  <data name="Browse" xml:space="preserve"><value>Обзор…</value></data>
+  <data name="FileNames" xml:space="preserve"><value>Имена файлов</value></data>
+  <data name="Template" xml:space="preserve"><value>Шаблон</value></data>
+  <data name="TemplateHint" xml:space="preserve"><value>{title} {artist} {albumartist} {album} {track} {disc} {year} {genre} {n} (номер в списке). Косая черта создаёт папку.</value></data>
+  <data name="IfFileExists" xml:space="preserve"><value>Если файл есть</value></data>
+  <data name="CreatePlaylist" xml:space="preserve"><value>Создать плейлист M3U8</value></data>
+  <data name="Export" xml:space="preserve"><value>Экспортировать</value></data>
+</root>
