@@ -104,4 +104,8 @@ If the year, genre, disc or track number is missing, the separator after it is d
 | `tests/TuneLift.Core.Tests` | Unit tests |
 | `installer` | Inno Setup script |
 
+## License
+
+[MIT](LICENSE)
+
 TuneLift is not affiliated with Apple Inc. iTunes is a trademark of Apple Inc.
